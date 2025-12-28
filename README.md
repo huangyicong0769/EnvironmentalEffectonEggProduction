@@ -15,8 +15,8 @@ pip install uv
 
 Clone and cd to directory.
 ```bash
-git clone XXX
-cd XXX
+git clone https://github.com/huangyicong0769/EnvironmentalEffectonEggProduction.git
+cd EnvironmentalEffectonEggProduction
 ```
 
 Install required packages.
